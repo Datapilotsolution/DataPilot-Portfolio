@@ -1,43 +1,58 @@
+🚀 DataPilot Solutions
 
-# 🚀 DataPilot Solutions
+Turning Data Into Smart Decisions
 
-### Turning Data Into Decisions
+Welcome to DataPilot Solutions — a data analytics startup focused on transforming raw data into meaningful business insights.
 
-Welcome to DataPilot Solutions!
+👨‍💻 Founder
 
-We are an emerging data science and analytics startup focused on transforming raw data into meaningful business insights.
+Abdullah Gul
+Data Science Student | Data Analyst
 
-## 🎯 Our Services
+🎯 Our Services
 
-- Data Analysis with Python
+- Data Analysis
+- Excel Dashboard Development
+- Power BI Reports
 - Business Intelligence
-- Power BI Dashboards
 - Data Visualization
-- Data Cleaning and Processing
+- Business Performance Reporting
 
-## 🛠️ Technologies
+📊 Featured Project: Hotel Analytics Dashboard
 
-- Python
-- Pandas
-- NumPy
+Tools Used: Microsoft Excel
+
+Key Performance Indicators (KPIs)
+
+- Total Revenue
+- Total Expenses
+- Total Bookings
+- Net Profit
+
+Dashboard Features
+
+- Monthly Revenue Analysis
+- Room Type Revenue Analysis
+- Monthly Performance Summary
+- Business Insights
+
+🛠️ Technology
+
+- Microsoft Excel
 - Power BI
+- Python
 - SQL
-- Excel
 
-## 🌍 Our Mission
+🎯 Our Mission
 
-To help businesses make smarter, data-driven decisions through technology and analytics.
+To help businesses make better decisions through data analytics and visualization.
 
-## 👨‍💻 Founder
+📩 Contact
 
-Abdullah Gul  
-Founder – DataPilot Solutions
-
-## 📍 Location
-
-Pakistan
+Founder: Abdullah Gul
+GitHub: "abdullahgul098" (https://github.com/abdullahgul098)
 
 ---
 
-**DataPilot Solutions | Turning Data Into Decisions**
+DataPilot Solutions — Your Data, Our Insights.
 
